@@ -20,6 +20,6 @@ Currently studying at Anadolu University, focusing on Data Engineering and Machi
 
 ### Tech Stack & Tools
 
-- **Languages:** Python, SQL, JavaScript
+- **Languages:** Python, SQL
 - **Data & ML:** Pandas, NumPy, Scikit-Learn
 - **Cloud & Infrastructure:** AWS (Lambda, S3, Rekognition), Docker, GitHub Actions (CI/CD), Linux, Git
